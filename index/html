@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D-печать жилых домов | Сайбулатова А., Злавдунов Р. Е.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #1e293b 0%, #334155 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans leading-relaxed">
+
+    <header class="gradient-bg text-white py-24 px-6 text-center shadow-lg">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">ЭТАПЫ И ТЕХНОЛОГИИ 3D-ПЕЧАТИ ЖИЛЫХ ДОМОВ</h1>
+        <p class="text-xl md:text-2xl text-slate-300 max-w-3xl mx-auto font-light">
+            Аддитивное строительство как революционное решение в архитектуре и градостроительстве
+        </p>
+    </header>
+
+    <main class="max-w-5xl mx-auto py-16 px-6">
+        
+        <section class="grid md:grid-cols-3 gap-12 mb-20">
+            <div class="md:col-span-2">
+                <h2 class="text-3xl font-bold mb-6 text-slate-800 border-b-2 border-blue-500 pb-2 inline-block">Аннотация</h2>
+                <p class="text-lg text-slate-600 leading-relaxed italic">
+                    Исследование принципов аддитивного строительства жилых зданий, этапов его становления, ключевых преимуществ и анализа реализованных проектов по всему миру.
+                </p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100">
+                <h3 class="font-bold text-slate-500 uppercase text-xs tracking-widest mb-4">Авторы</h3>
+                <p class="font-semibold text-slate-800 mb-1">Сайбулатова А.</p>
+                <p class="text-sm text-slate-500 mb-4 font-light leading-snug">Ассоциированный профессор, МОК</p>
+                <p class="font-semibold text-slate-800 mb-1">Злавдунов Р. Е.</p>
+                <p class="text-sm text-slate-500 font-light">Студент, МОК</p>
+                <div class="mt-6 pt-6 border-t text-xs text-slate-400">Алматы, 2026</div>
+            </div>
+        </section>
+
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold mb-10 text-center">Технологический процесс</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">Принцип работы</h3>
+                    <p class="text-slate-600">Специальное устройство движется по траектории и наносит материал слой за слоем с точностью до миллиметра, следуя цифровой модели.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">Материалы</h3>
+                    <ul class="space-y-3 text-slate-600">
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>Бетонные и цементные смеси</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>Экологичные геополимеры</li>
+                        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>Строительные отходы</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20 bg-slate-100 p-12 rounded-3xl">
+            <h2 class="text-3xl font-bold mb-10 text-slate-800">Мировые проекты</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-2xl font-black text-blue-500 mb-1 italic">ICON</div>
+                    <div class="text-xs uppercase tracking-widest text-slate-400">США</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-2xl font-black text-blue-500 mb-1 italic">WinSun</div>
+                    <div class="text-xs uppercase tracking-widest text-slate-400">Китай</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-2xl font-black text-blue-500 mb-1 italic">Apis Cor</div>
+                    <div class="text-xs uppercase tracking-widest text-slate-400">Россия</div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-2xl font-black text-blue-500 mb-1 italic">Milestone</div>
+                    <div class="text-xs uppercase tracking-widest text-slate-400">Нидерланды</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20 text-center max-w-3xl mx-auto">
+            <div class="inline-block bg-blue-600 text-white px-8 py-4 rounded-full text-4xl font-bold mb-6">30–40%</div>
+            <h3 class="text-2xl font-bold mb-4">Снижение энергопотребления</h3>
+            <p class="text-slate-600 leading-relaxed font-light">
+                Проекты, спроектированные по принципам пассивного дома, показывают значительное преимущество в энергоэффективности по сравнению с традиционными зданиями.
+            </p>
+        </section>
+
+        <section class="mb-20 border-t pt-16">
+            <h2 class="text-3xl font-bold mb-10 text-slate-800">Текущие вызовы</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="font-bold mb-2">Нормативы</h4>
+                    <p class="text-sm text-slate-500 font-light">Бюрократические сложности и адаптация строительных норм под 3D-печать.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-2">Высотность</h4>
+                    <p class="text-sm text-slate-500 font-light">Технические ограничения большинства принтеров на 1–2 этажных объектах.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-2">Автоматизация</h4>
+                    <p class="text-sm text-slate-500 font-light">Необходимость ручного монтажа инженерных систем (электрика, сантехника).</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-12 px-6 text-center border-t border-slate-800">
+        <p class="text-sm mb-2 italic">Материалы научной статьи (2026)</p>
+        <p class="text-xs uppercase tracking-widest">© Международная Образовательная Корпорация</p>
+    </footer>
+
+</body>
+</html>
